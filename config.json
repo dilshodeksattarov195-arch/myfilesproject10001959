@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "smseave",
+        "uuid": 8259144,
+        "checksum": "380u9"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
